@@ -1,0 +1,27 @@
+{
+  "parameter_keys": [
+    "Rainfall",
+    "Tmin",
+    "Tmax",
+    "RH",
+    "RH_min",
+    "RH_max",
+    "SSH",
+    "Wind"
+  ],
+  "risk_thresholds": [
+    [0.2, "Very Low"],
+    [0.4, "Low"],
+    [0.6, "Moderate"],
+    [0.8, "High"],
+    [1.01, "Very High"]
+  ],
+  "final_risk_weights": {
+    "threshold_match": 0.35,
+    "weighted_score": 0.35,
+    "daily_favourability": 0.2,
+    "interaction": 0.1
+  },
+  "max_interaction_bonus": 0.25,
+  "weight_table_path": "app/weights/weather_param_weights_by_at.csv"
+}

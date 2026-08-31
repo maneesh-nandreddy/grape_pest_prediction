@@ -1,0 +1,43 @@
+stage,parameter,modifier
+Shoot development,Rainfall,1.2
+Shoot development,Tmin,1.0
+Shoot development,Tmax,1.0
+Shoot development,RH,1.3
+Shoot development,SSH,1.0
+Shoot development,Wind,0.8
+Back pruning / Fruit pruning,Rainfall,1.0
+Back pruning / Fruit pruning,Tmin,1.0
+Back pruning / Fruit pruning,Tmax,1.0
+Back pruning / Fruit pruning,RH,1.1
+Back pruning / Fruit pruning,SSH,1.0
+Back pruning / Fruit pruning,Wind,0.9
+Bud burst,Rainfall,1.0
+Bud burst,Tmin,1.2
+Bud burst,Tmax,1.2
+Bud burst,RH,1.0
+Bud burst,SSH,1.1
+Bud burst,Wind,0.8
+Shoot growth,Rainfall,1.1
+Shoot growth,Tmin,1.2
+Shoot growth,Tmax,1.2
+Shoot growth,RH,1.0
+Shoot growth,SSH,1.1
+Shoot growth,Wind,0.9
+Flowering,Rainfall,1.5
+Flowering,Tmin,1.2
+Flowering,Tmax,1.3
+Flowering,RH,1.5
+Flowering,SSH,1.1
+Flowering,Wind,1.2
+Fruit set,Rainfall,1.3
+Fruit set,Tmin,1.2
+Fruit set,Tmax,1.2
+Fruit set,RH,1.3
+Fruit set,SSH,1.1
+Fruit set,Wind,1.0
+Berry development,Rainfall,1.2
+Berry development,Tmin,1.1
+Berry development,Tmax,1.1
+Berry development,RH,1.2
+Berry development,SSH,1.3
+Berry development,Wind,0.9

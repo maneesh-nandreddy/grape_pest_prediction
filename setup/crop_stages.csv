@@ -1,0 +1,18 @@
+pruning_type,week_start,week_end,stage
+primary,0,1,Primary pruning
+primary,1,3,Bud burst
+primary,3,6,Shoot development
+primary,6,10,Cane development
+primary,10,15,Canopy development
+primary,15,19,Cane maturation
+primary,19,999,Pre-Fruit pruning
+secondary,0,1,Fruit pruning
+secondary,1,3,Bud burst
+secondary,3,5,Shoot development
+secondary,5,7,Inflorescence development
+secondary,7,9,Flowering
+secondary,9,11,Fruit set
+secondary,11,15,Berry development
+secondary,15,18,Veraison
+secondary,18,21,Berry ripening
+secondary,21,999,Harvest

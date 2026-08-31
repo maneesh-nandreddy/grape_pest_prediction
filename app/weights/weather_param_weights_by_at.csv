@@ -1,0 +1,17 @@
+Crop,Pest/Disease,Pest/Disease,Category,Type,Temp,RH,SSH,Wind,Rainfall,Rainy_days,Total_Weightage
+Grape,downy mildew,Downy Mildew,Disease,Fungal,15,30,20,10,30,5,100
+Grape,powdery mildew,Powdery Mildew,Disease,Fungal,20,20,20,10,20,5,100
+Grape,anthracnose,Anthracnose,Disease,Fungal,20,25,20,10,20,5,100
+Grape,black rot,Black Rot,Disease,Fungal,15,30,20,10,30,5,100
+Grape,botrytis bunch rot,Botrytis Bunch Rot,Disease,Fungal,15,35,20,10,30,5,100
+Grape,bacterial leaf spot,Bacterial Leaf Spot,Disease,Bacterial,20,25,20,10,20,5,100
+Grape,thrips,Thrips,Pest,Insect,25,20,15,10,20,5,100
+Grape,mealybug,Mealybug,Pest,Insect,20,25,15,10,20,5,100
+Grape,flea beetle,Flea Beetle,Pest,Insect,25,15,10,10,20,5,100
+Grape,girdle beetle,Girdle Beetle,Pest,Insect,25,15,10,10,20,5,100
+Grape,stem borer,Stem Borer,Pest,Insect,25,15,10,10,20,5,100
+Grape,leaf roller,Leaf Roller,Pest,Insect,25,20,10,10,20,5,100
+Grape,scale insect,Scale Insect,Pest,Insect,20,25,10,10,20,5,100
+Grape,leaf hopper,Leaf Hopper,Pest,Insect,20,20,10,10,20,5,100
+Grape,tobacco caterpillar,Tobacco Caterpillar,Pest,Insect,25,15,10,10,20,5,100
+Grape,red spider mite,Red Spider Mite,Pest,Insect,30,10,5,10,15,5,100
